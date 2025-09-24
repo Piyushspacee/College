@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .photo{
+            width: 700px;
+            margin: 60px;
+            border-radius: 20px;
+            border: solid;
+            float: left;
+            
+
+        }
+        
+        footer{
+            color: red;
+            
+        }
+        p{
+            font-size: 2rem;
+        }
+        .home-page-btn{
+            color: white;
+            text-decoration: none;
+        }
+        .header{
+            display: inline-block;
+            padding: 10px;
+            border: 1px solid;
+            border-radius: 20px;
+            background-color: black;
+        }
+        .header:hover{
+            box-shadow: 0 0 20px 0;
+        }
+        .timage{
+            width: 100%;
+            background-image: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url(background.jpg);
+            background-position: center;
+            background-size: cover;
+            padding: 10px 0  100px;
+            text-align: center;
+            
+        }
+        .timage h1{
+            color: white;
+            font-size: 32px;
+        }
+        .logo{
+            height: 100px;
+            width: 100px;
+            border-radius: 20px;
+        }
+        .logo:hover{
+            box-shadow: 0 0 50px 0;
+            width: 200px;
+            height: auto;
+            transition: 2s;
+        }
+        nav{
+            display: flex;
+            padding: 2% 5% ;
+            justify-content: space-between;
+            align-items: center;
+
+        }
+        .nav-links{
+            flex: 1;
+            text-align: right;
+        }
+
+        .nav-links ul li{
+            list-style: none;
+            display: inline-block;
+            padding: 12px;
+
+        }
+        .nav-links ul li a{
+            color: aliceblue;
+            text-decoration: none;
+            font-size: 20px;
+        }
+        .nav-links ul li::after{
+            content: '';
+            width: 0%;
+            height: 2px;
+            background: red;
+            display: block;
+            border-radius: 25px;
+            margin: auto;
+            transition: 0.5s;
+        }
+        .nav-links ul li:hover:after{
+            width: 100%;
+        }
+        @media (min-width: 319px) and (max-width: 480px){
+            .photo{
+            width: 300px;
+            margin: 60px;
+            
+        }
+        
+        p{
+            font-size: 1rem;
+        }
+        .home-page-btn{
+            color: white;
+            text-decoration: none;
+        }
+        .header{
+            display: inline-block;
+            padding: 5px;
+            border: 1px solid;
+            border-radius: 20px;
+            background-color: black;
+        }
+        .header:hover{
+            box-shadow: 0 0 20px 0;
+        }
+        .timage{
+            width: 100%;
+            height: 20px;
+            background-image: linear-gradient(rgba(0,0,0,0.7),rgba(202, 21, 21, 0.7)),url(background.jpg);
+            background-position: center;
+            background-size: cover;
+            padding: 10px 0  100px;
+            text-align: center;
+            
+        }
+        .timage h1{
+            color: white;
+            font-size: 22px;
+        }
+        .logo{
+            height: 8%;
+            width: 80px;
+            border-radius: 20px;
+        }
+        nav{
+            display: flex;
+            padding: 2% 5% ;
+            justify-content: space-between;
+            align-items: center;
+
+        }
+        .nav-links{
+            flex: 1;
+            text-align: right;
+
+        }
+
+        .nav-links ul li{
+            list-style: none;
+            display: inline-block;
+            padding: 12px;
+
+        }
+        .nav-links ul li a{
+            color: aliceblue;
+            text-decoration: none;
+            font-size: 10px;
+        }
+        .nav-links ul li::after{
+            content: '';
+            width: 0%;
+            height: 2px;
+            background: red;
+            display: block;
+            border-radius: 25px;
+            margin: auto;
+            transition: 0.5s;
+        }
+        .nav-links ul li:hover:after{
+            width: 100%;
+        }   
+        }
+    </style>
+</head>
+<body>
+    <section class="timage">
+        <nav>
+            <img class="logo" src="images/logo.jpg" >
+            <div class="nav-links">
+                <i class="fa fa-times"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="cources.html">COURSE</a></li>
+                    <li><a href="contact.html">CONTACT US</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars"></i>
+        </nav>
+        <h1>ABOUT</h1>
+    </section>
+     <img class="photo" src="images/mainb.png" >
+     <p>
+        Over the last thirty years,<b>Dr. Vithalrao Vikhe Patil College of Engineering</b> Ahmednagar has been in the forefront imparting high quality technical education offering UG & PG courses and is one of the top engineering colleges in Maharashtra state.<br>
+
+The Institute was established in the year 1983 in the proximity of Ahmednagar Industrial area offering undergraduate & postgraduate courses.
+ Over the years it has grown into a premier institution with excellent teaching-learning environment to achieve excellence in imparting quality technical education thereby generating technocrats compatible with needs of current industries & society. State of the art infrastructure, dedicated and qualified staff, highly conducive environment for teaching-learning process and a lush green campus are the hallmarks of this professionally managed institution.<br>
+UG courses are accredited by National Board of Accreditation, New Delhi. The institution is affiliated to Savitribai Phule Pune University, recognized by the Government of Maharashtra & approved by AICTE (All India Council for Technical Education), New Delhi.<br>
+DVVCOE has understood the importance of broad based education and has created a conducive environment for the students to blossom into complete individuals. DVVCOE believes in inculcating right attitude in the minds of young students and develop them as individuals who have the innate desire not just to succeed in their own lives but also to contribute meaningfully to societal development in all possible spheres. Most of our final year (B.E.) students have First Class with Distinction in their seven semester result. The Institute has provided excellent infrastructure to support every stage of the placement process. Many reputed national and multinational companies visit our institution for campus recruitment annually.<br>
+Institution has produced a large number of distinguished alumni who are working in reputed organizations in India and abroad and have contributed immensely to the cause of the nation building and the society.
+     </p>
+     <div class="header">
+        <a class="home-page-btn" href="index.html">Go To Home Page</a>
+    </div>
+</body>
+
+<footer>
+    <p>© Potharkar Pratik. All rights reserved.</p>
+</footer>
+</html>

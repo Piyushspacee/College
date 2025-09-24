@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .timage{
+            width: 100%;
+            background-image: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url(background.jpg);
+            background-position: center;
+            background-size: cover;
+            padding: 10px 0  100px;
+            text-align: center;
+            
+        }
+        .timage h1{
+            color: white;
+            font-size: 32px;
+        }
+        .logo{
+            height: 100px;
+            width: 100px;
+            border-radius: 20px;
+        }
+        .logo:hover{
+            box-shadow: 0 0 50px 0;
+            width: 200px;
+            height: auto;
+            transition: 2s;
+        }
+        nav{
+            display: flex;
+            padding: 2% 5% ;
+            justify-content: space-between;
+            align-items: center;
+
+        }
+        .nav-links{
+            flex: 1;
+            text-align: right;
+        }
+
+        .nav-links ul li{
+            list-style: none;
+            display: inline-block;
+            padding: 12px;
+
+        }
+        .nav-links ul li a{
+            color: aliceblue;
+            text-decoration: none;
+            font-size: 20px;
+        }
+        .nav-links ul li::after{
+            content: '';
+            width: 0%;
+            height: 2px;
+            background: red;
+            display: block;
+            border-radius: 25px;
+            margin: auto;
+            transition: 0.5s;
+        }
+        .nav-links ul li:hover:after{
+            width: 100%;
+        }
+        .course{
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <section class="timage">
+        <nav>
+            <img class="logo" src="/images/logo.jpg" >
+            <div class="nav-links">
+                <i class="fa fa-times"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="aboutus.html">ABOUT</a></li>
+                    
+                    <li><a href="contact.html">CONTACT US</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars"></i>
+        </nav>
+        <h1>OUR COURSES</h1>
+    </section>
+    <div class="course">
+        <h1>* INFORMATION TECHNOLOGY *</h1><a href="/cources_info/it.html">Konw more about IT</a>
+        
+        <h1>* COMPUTER SCIENCE & DESIGN ENGINEERING *</h1><a href="/cources_info/csdinfo.html">Konw more about CSD</a>
+        
+        <h1>* CIVIL ENGINEERING *</h1><a href="/cources_info/Civil.html">Konw more about CIVIL</a>
+        
+        <h1>* MECHANICAL ENGINEERING *</h1><a href="/cources_info/Mechanical.html">Konw more about MECHANICAL</a>
+        
+        <h1>* ELECTRICAL ENGINEERING *</h1><a href="/cources_info/Electrical.html">Konw more about ELECTRICAL</a>
+        <h1>* ELECTRONICS & TELECOMMUNICATION ENGINEERING *</h1><a href="/cources_info/entc.html">Konw more about ENTC</a>
+    </div>
+</body>
+</html>
